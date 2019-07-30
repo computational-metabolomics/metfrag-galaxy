@@ -324,7 +324,7 @@ To make the output more manageble results below certain criteria can be removed 
 performed on the potential compounds prior to predicting the in silico spectra
 
 Additional notes
-----------
+--------------------
 
 The following adducts are currently supported in the MSP file. The neutral mass is automatically calculated for the
  precursor m/z by subtracting the adduct mass
