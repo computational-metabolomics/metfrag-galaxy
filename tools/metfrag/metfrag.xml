@@ -99,20 +99,7 @@
             <option value="massbank">MassBank</option>
         </param>
         <param name="meta_select_col" type="select" label="Choose how additional metadata columns are extracted"
-               help="The MetFrag output can    '[M+H]+': 1.007276,
-    '[M+NH4]+': 18.034374,
-    '[M+Na]+': 22.989218,
-    '[M+K]+': 38.963158,
-    '[M+CH3OH+H]+': 33.033489,
-    '[M+ACN+H]+': 42.033823,
-    '[M+ACN+Na]+': 64.015765,
-    '[M+2ACN+H]+': 83.06037,
-    '[M-H]-': -1.007276,
-    '[M+Cl]-': 34.969402,
-    '[M+HCOO]-': 44.99819,
-    '[M-H+HCOOH]-': 44.99819,  # same as above but different style of writing adduct
-    '[M+CH3COO]-': 59.01385,
-    '[M-H+CH3COOH]-': 59.01385  # same as above but different style of writing adduct have additional meta data columns added, these can be either extracted
+               help="The MetFrag output can have additional meta data columns added, these can be either extracted
                from all MSP parameters or from the 'Name' and 'RECORD_TITLE' MSP parameter. Additionally, columns
                can be added from the 'Name' or 'RECORD_TITLE' parameter by splitting on | and :
                e.g. 'MZ:100.2 | RT:20 | xcms_grp_id:1' would create MZ,RT and xcms_grp_id columns">
@@ -326,8 +313,8 @@ performed on the potential compounds prior to predicting the in silico spectra
 Additional notes
 --------------------
 
-The following adducts are currently supported in the MSP file. The neutral mass is automatically calculated for the
- precursor m/z by subtracting the adduct mass
+The following adducts (and format) are currently supported in the MSP file. The neutral mass is automatically
+ calculated for the precursor m/z by subtracting the adduct mass
 
 - '[M+H]+': 1.007276,
 - '[M+NH4]+': 18.034374,
@@ -340,9 +327,9 @@ The following adducts are currently supported in the MSP file. The neutral mass 
 - '[M-H]-': -1.007276,
 - '[M+Cl]-': 34.969402,
 - '[M+HCOO]-': 44.99819,
-- '[M-H+HCOOH]-': 44.99819,  # same as above but different style of writing adduct
+- '[M-H+HCOOH]-': 44.99819,
 - '[M+CH3COO]-': 59.01385,
-- '[M-H+CH3COOH]-': 59.01385  # same as above but different style of writing adduct
+- '[M-H+CH3COOH]-': 59.01385
 
 Developers and contributors
 ---------------------------
