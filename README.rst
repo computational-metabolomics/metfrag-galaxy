@@ -51,7 +51,7 @@ Version 2.4.2+galaxy0.1.9
  - Additional adduct forms for negative added
  - Version system changed to IUC style (TOOL_VERSION+GALAXY_TOOL_VERSION)
  - Memory regex check added to stdio - should now repeat at higher memory if low memory error found
- - Update unit-tests to use RP022611 MassBank data (Glucose) as the results from MassBank can be more appropriately assessed
+ - Update unit-tests to use RP022611 MassBank data (Glucose)
 
 
 Version 0.1.8:
