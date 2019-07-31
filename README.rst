@@ -52,6 +52,7 @@ Version 2.4.2+galaxy0.1.9
  - Version system changed to IUC style (TOOL_VERSION+GALAXY_TOOL_VERSION)
  - Memory regex check added to stdio - should now repeat at higher memory if low memory error found
  - Update unit-tests to use RP022611 MassBank data (Glucose)
+ - Changed "Minimum percentage of explain peaks" argument to float
 
 
 Version 0.1.8:
