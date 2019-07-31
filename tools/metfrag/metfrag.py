@@ -272,14 +272,16 @@ def run_metfrag(meta_info, peaklist, args, wd, spectrac, adduct_types):
     # =============== Update param based on MSP metadata ======================
     # Replace param details with details from MSP if required
     if 'precursor_type' in meta_info and meta_info['precursor_type'] in adduct_types:
-        nm = float(meta_info['precursor_mz']) - adduct_types[meta_info['precursor_type']]
+==== BASE ====
+
+        nm = float(meta_info['precursor_mz']) + adduct_types[meta_info['precursor_type']]
+==== BASE ====
         paramd["PrecursorIonMode"] = int(round(adduct_types[meta_info['precursor_type']], 0))
     elif not args.skip_invalid_adducts:
         paramd["PrecursorIonMode"] = paramd['PrecursorIonModeDefault']
-        nm = float(meta_info['precursor_mz']) - paramd['nm_mass_diff_default']
-    else:
-        print('Skipping {}'.format(paramd["SampleName"]))
-        return '', ''
+==== BASE ====
+        nm = float(meta_info['precursor_mz']) + paramd['nm_mass_diff_default']
+==== BASE ====
 
     paramd["NeutralPrecursorMass"] = nm
 
