@@ -2,6 +2,19 @@
     <description>
         Visualisation for MetFrag results
     </description>
+    <edam_topics>
+        <edam_topic>topic_0092</edam_topic> <!-- Data visualisation -->
+    </edam_topics>
+    <edam_operations>
+        <edam_operation>operation_3214</edam_operation> <!-- Spectral analysis -->
+        <edam_operation>operation_3694</edam_operation> <!-- Mass spectrum visualisation -->
+        <edam_operation>operation_3627</edam_operation> <!-- Mass spectra calibration -->
+        <edam_operation>operation_0337</edam_operation> <!-- Visualisation -->
+        <edam_operation>operation_3636</edam_operation> <!-- MRM/SRM -->
+        <edam_operation>operation_3628</edam_operation> <!-- Chromatographic alignment -->
+        <edam_operation>operation_4074</edam_operation> <!-- Compound identification -->
+    </edam_operations>
+
     <requirements>
         <requirement type="package" version="2.4.5">metfrag</requirement>
         <requirement type="package" version="0.9">cdk-inchi-to-svg</requirement>
