@@ -1,4 +1,4 @@
-<tool id="metfrag" name="MetFrag" version="2.4.5+galaxy3" profile="18.01">
+<tool id="metfrag" name="MetFrag" version="2.4.5+galaxy4" profile="18.01">
     <description>
         in silico fragmentor for compound annotation of mass spectrometry fragmentation spectra
     </description>
